@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b0c10">
+  <title>하영호 · 강사 프로필</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Newsreader:opsz,wght@6..72,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo" href="#home" aria-label="홈으로">HA<span>.</span></a>
+    <nav class="desktop-nav" aria-label="주 메뉴">
+      <a class="active" href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#work">Work</a>
+      <a href="#experience">Experience</a>
+    </nav>
+    <div class="header-actions">
+      <button class="theme-toggle" id="themeToggle" type="button" aria-label="테마 변경">
+        <span class="sun"></span>
+        <span id="themeLabel">Dark</span>
+      </button>
+      <button class="menu-toggle" id="menuToggle" type="button" aria-expanded="false" aria-controls="mobileMenu">
+        <span id="menuLabel">Menu</span>
+        <i></i>
+      </button>
+    </div>
+  </header>
+
+  <div class="mobile-menu" id="mobileMenu" hidden>
+    <nav aria-label="모바일 메뉴">
+      <a href="#home"><span>01</span>Home</a>
+      <a href="#about"><span>02</span>About</a>
+      <a href="#work"><span>03</span>Work</a>
+      <a href="#experience"><span>04</span>Experience</a>
+    </nav>
+    <div class="mobile-contact">
+      <a href="mailto:hello@example.com">hello@example.com</a>
+      <a href="#" aria-label="GitHub">GitHub</a>
+    </div>
+  </div>
+
+  <main>
+    <section class="stage" id="home" aria-label="소개">
+      <canvas id="scene" aria-hidden="true"></canvas>
+      <div class="grain" aria-hidden="true"></div>
+      <div class="vignette" aria-hidden="true"></div>
+
+      <article class="panel hero-panel active">
+        <div class="identity">
+          <p class="name">하영호 <span>· Yeongho.Ha</span></p>
+          <p class="role">Autonomous Mobility &amp; AI Instructor</p>
+          <div class="contacts">
+            <a href="#about">Profile</a>
+            <a href="#work">Expertise</a>
+            <a href="#experience">Experience</a>
+          </div>
+        </div>
+        <img class="portrait" src="assets/yeongho-ha.jpg" alt="하영호 강사 프로필 사진">
+        <h1><span>현장을 이해하고,</span><em>미래를 실습합니다.</em></h1>
+      </article>
+
+      <article class="panel">
+        <span class="number">01</span>
+        <h2><span>자율주행 시스템을</span><span>현장에 적용합니다.</span></h2>
+        <p>모바일 로봇과 스마트 물류의 실제 구조를 이해하고, 센서부터 제어·최적화까지 이어지는 문제를 해결합니다.</p>
+        <div class="chips"><span>자율주행 시스템</span><span>모바일 로봇 공학</span><span>스마트 물류 자동화</span></div>
+      </article>
+
+      <article class="panel">
+        <span class="number">02</span>
+        <h2><span>AI 도구로 개발을</span><span>더 빠르게 확장합니다.</span></h2>
+        <p>바이브코딩과 AI 에이전트를 활용해 기획부터 구현, 검증까지의 개발 흐름을 실전적으로 만듭니다.</p>
+        <div class="chips"><span>AI 코딩 도구</span><span>바이브코딩</span><span>AI 에이전트</span></div>
+      </article>
+
+      <article class="panel">
+        <span class="number">03</span>
+        <h2><span>데이터와 알고리즘으로</span><span>현상을 분석합니다.</span></h2>
+        <p>머신러닝과 빅데이터 분석을 기반으로 시뮬레이션과 최적화 알고리즘을 고도화합니다.</p>
+        <div class="chips"><span>머신러닝</span><span>알고리즘 고도화</span><span>빅데이터 분석</span></div>
+      </article>
+
+      <article class="panel">
+        <span class="number">04</span>
+        <h2><span>연구를 실무로,</span><span>실무를 교육으로.</span></h2>
+        <p>대학교 연구실과 산업 현장을 경험하며 자율주행 로봇, 물류 시스템, 휠체어 주행 보조 모듈을 개발했습니다.</p>
+        <div class="chips"><span>R&amp;D</span><span>Project Leadership</span><span>Industrial Systems</span></div>
+      </article>
+
+      <article class="panel">
+        <span class="number">05</span>
+        <h2><span>다음 세대의 기술을</span><span>함께 만들어갑니다.</span></h2>
+        <p>Microsoft Elixirr AI 강사로서 실습 중심의 교육과 기술 컨설팅을 이어가고 있습니다.</p>
+        <div class="chips"><span>Microsoft Elixirr</span><span>AI Education</span><span>Autonomous Mobility</span></div>
+        <div class="cta"><a href="#about">Profile</a><a href="#work">Expertise</a><a href="#experience">Experience</a></div>
+      </article>
+
+      <div class="progress" aria-hidden="true">
+        <i class="active"></i><i></i><i></i><i></i><i></i><i></i>
+      </div>
+      <a class="scroll-hint" href="#about" aria-label="아래로 스크롤">
+        <span>SCROLL</span>
+        <b>↓</b>
+      </a>
+    </section>
+
+    <section class="content-section" id="about">
+      <p class="eyebrow">About</p>
+      <h2><span>현장과 연구를 잇는</span><span>기술 전문가입니다.</span></h2>
+      <div class="about-grid">
+        <p>자율주행 모바일 로봇과 스마트 물류 분야의 연구·개발 경험을 바탕으로 AI 코딩과 에이전트 기술을 교육합니다. 복잡한 기술을 이해 가능한 과정으로 풀어내는 실습 중심 강의를 지향합니다.</p>
+        <dl>
+          <div><dt>Instructor</dt><dd>Microsoft Elixirr AI 강사</dd></div>
+          <div><dt>CEO</dt><dd>Paracle Mobility 대표</dd></div>
+          <div><dt>Education</dt><dd>컴퓨터정보학 석사 · 전기공학 학사</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="content-section" id="work">
+      <p class="eyebrow">Expertise &amp; Skills</p>
+      <div class="work-list">
+        <a href="#experience"><span>01</span><h3>AI 코딩 개발</h3><p>바이브코딩 · AI 에이전트</p><b>↗</b></a>
+        <a href="#experience"><span>02</span><h3>자율주행 로보틱스</h3><p>Mobile Robot · Control</p><b>↗</b></a>
+        <a href="#experience"><span>03</span><h3>물류 최적화</h3><p>Smart Logistics · Algorithm</p><b>↗</b></a>
+      </div>
+    </section>
+
+    <section class="content-section footer-section" id="experience">
+      <p class="eyebrow">Major Experience</p>
+      <h2><span>개발, 연구, 교육을</span><span>현장에서 이어갑니다.</span></h2>
+      <div class="experience-list">
+        <article><span>2024—현재</span><h3>Microsoft Elixirr 강사</h3><p>바이브코딩 · AI 에이전트 교육</p></article>
+        <article><span>현재</span><h3>Paracle Mobility 대표</h3><p>AI 기반 휠체어 주행 보조 모듈 개발</p></article>
+        <article><span>2년</span><h3>㈜ 필드로 연구원</h3><p>자율주행 모바일 로봇 · 물류거점로봇 시스템 · 물류 최적화 알고리즘</p></article>
+        <article><span>1년 6개월</span><h3>고려대 모바일 로보틱스 연구실</h3><p>머신러닝 기반 시뮬레이션 알고리즘 연구</p></article>
+        <article><span>2년</span><h3>호서대 자동제어 연구실</h3><p>교내 자율주행 셔틀 시범사업</p></article>
+      </div>
+      <footer>
+        <span>© 2026 하영호</span>
+        <div><a href="#home">Top</a></div>
+      </footer>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
